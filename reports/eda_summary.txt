@@ -1,0 +1,42 @@
+EXPLORATORY DATA ANALYSIS - KEY FINDINGS
+
+Dataset Shape: (1200, 14)
+
+Missing Values:
+OrderID               0
+Date               1200
+CustomerID            0
+Product               2
+Quantity              2
+UnitPrice             2
+ShippingAddress       0
+PaymentMethod         0
+OrderStatus           0
+TrackingNumber        0
+ItemsInCart           2
+CouponCode          309
+ReferralSource        0
+TotalPrice            2
+
+Spearman Correlation:
+             Quantity  UnitPrice  ItemsInCart  TotalPrice
+Quantity     1.000000   0.017308     0.490947    0.599626
+UnitPrice    0.017308   1.000000     0.013869    0.756768
+ItemsInCart  0.490947   0.013869     1.000000    0.289808
+TotalPrice   0.599626   0.756768     0.289808    1.000000
+
+Payment Method Counts:
+PaymentMethod
+Online         258
+Cash           246
+Credit Card    234
+Debit Card     232
+Gift Card      230
+
+Order Status Counts:
+OrderStatus
+Cancelled    250
+Returned     247
+Pending      237
+Shipped      235
+Delivered    231

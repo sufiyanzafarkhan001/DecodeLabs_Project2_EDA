@@ -1,0 +1,42 @@
+# Data Quality Notes – EDA
+
+## 1. Missing Values
+- Date column contains 1200 missing values.
+- Product, Quantity, UnitPrice, ItemsInCart and TotalPrice contain 2 missing values each.
+- CouponCode contains 309 missing values.
+
+## 2. Duplicate Records
+- No exact duplicate records were found.
+
+## 3. Outlier Detection
+- Quantity: 0 outliers.
+- UnitPrice: 0 outliers.
+- ItemsInCart: 124 outliers.
+- TotalPrice: 8 outliers.
+
+## 4. Unusual Values
+- ItemsInCart has a maximum value of 99,102, while its median is 6.
+- These extreme values require further investigation.
+
+## 5. Correlation Analysis
+- Quantity and TotalPrice show a positive correlation.
+- UnitPrice and TotalPrice show a positive correlation.
+- ItemsInCart has unusual values that may affect Pearson correlation.
+
+## 6. Conclusion
+The dataset contains missing values and unusual observations. These issues should be considered while interpreting the EDA results. No outliers were removed during this analysis.
+## 7. Detailed ItemsInCart Investigation
+
+- Total valid records: 1198.
+- Median value: 6.
+- Mean value: 5827.75.
+- Maximum value: 99102.
+- Values greater than 14: 124 (approximately 10.35%).
+- Pearson correlation with TotalPrice: -0.017.
+- Spearman correlation with TotalPrice: 0.290.
+
+### Observation
+ItemsInCart contains unusually large values compared with its median. Quantity values range from 1 to 5, while ItemsInCart reaches 99102. This suggests a possible data quality or column mapping issue that requires verification against the original source.
+
+### Action Taken
+No values were deleted or modified. The original cleaned dataset was preserved for further investigation.
