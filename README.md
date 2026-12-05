@@ -81,3 +81,34 @@ The analysis highlights potential data quality issues that may affect reporting 
 
 ## Conclusion
 This project demonstrates the use of Exploratory Data Analysis to understand an e-commerce dataset. It identifies important statistical patterns, missing values, unusual observations and relationships between numerical variables. The findings provide a foundation for further data cleaning and business analysis.
+## How to Run
+
+### 1. Install Required Libraries
+
+```bash
+pip install pandas numpy matplotlib seaborn scipy openpyxl
+```
+
+### 2. Run the Analysis Scripts
+
+Open the terminal in the project root directory and execute the scripts one by one:
+
+```bash
+python src/01_data_overview.py
+python src/02_descriptive_statistics.py
+python src/03_distribution_analysis.py
+python src/04_outlier_detection.py
+python src/05_correlation_analysis.py
+python src/06_key_findings.py
+python src/07_items_in_cart_investigation.py
+```
+
+### 3. Dataset Location
+
+The cleaned dataset is available at:
+
+`data/processed/cleaned_dataset.csv`
+
+### 4. Output Location
+
+Reports are saved in the `reports/` folder and visualizations are saved in the `visualizations/` folder.
