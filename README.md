@@ -52,5 +52,32 @@ This project focuses on Exploratory Data Analysis (EDA) of an e-commerce dataset
 - Distribution plots
 - Correlation heatmap
 
+## Executive Summary
+
+### 1. Problem Statement
+The objective of this project is to analyze an e-commerce dataset and identify patterns, trends, missing values, outliers and relationships between numerical variables.
+
+### 2. Methodology
+The analysis was performed using Python libraries such as Pandas, NumPy, Matplotlib, Seaborn and SciPy. The process included dataset overview, descriptive statistics, distribution analysis, IQR-based outlier detection and Pearson and Spearman correlation analysis.
+
+### 3. Key Findings
+- The dataset contains 1,200 records and 14 columns.
+- No exact duplicate records were found.
+- The Date column contains 1,200 missing values.
+- ItemsInCart has 124 values above the IQR upper limit of 14.
+- The maximum ItemsInCart value is 99,102, while its median is 6.
+- Quantity and UnitPrice show positive relationships with TotalPrice.
+- No outliers were removed during the analysis.
+
+### 4. Business Impact
+The analysis highlights potential data quality issues that may affect reporting and business decisions. Identifying unusual values and missing information can help improve data reliability and support better analysis of customer orders and sales.
+
+### 5. Recommendations
+- Verify unusually large ItemsInCart values against the original source data.
+- Investigate the missing Date values.
+- Review the two incomplete records.
+- Preserve original data until suspicious values are verified.
+- Perform further analysis after resolving data quality issues.
+
 ## Conclusion
-The analysis provides an overview of the dataset's numerical distributions, unusual values, missing data and correlations. The findings can help guide further data quality investigation and business analysis.
+This project demonstrates the use of Exploratory Data Analysis to understand an e-commerce dataset. It identifies important statistical patterns, missing values, unusual observations and relationships between numerical variables. The findings provide a foundation for further data cleaning and business analysis.
